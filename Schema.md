@@ -1,5 +1,5 @@
 # Postgres Database Schema
-## users
+## `users`
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -21,3 +21,18 @@
 * `has_many pins`
 * `has_many boards`
 * `has_many followers`
+## `pins`
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `title`       | string    | not null                       |
+| `details`     | text      |                                |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `board_id`    | integer   | indexed, foreign key           |
+| `created_at`  | datetime  | not null                       |
+| `update_at`   | datetime  | not null                       |
+* index on `user_id, unique: true`
+* index on `board_id, unique: true`
+* `belongs_to user`
+* `belongs_to board`
+
