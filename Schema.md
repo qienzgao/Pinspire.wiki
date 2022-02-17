@@ -21,6 +21,8 @@
 * `has_many pins`
 * `has_many boards`
 * `has_many followers`
+* `has_many followings`
+
 ## `pins`
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -31,8 +33,37 @@
 | `board_id`    | integer   | indexed, foreign key           |
 | `created_at`  | datetime  | not null                       |
 | `update_at`   | datetime  | not null                       |
-* index on `user_id, unique: true`
-* index on `board_id, unique: true`
+* index on `user_id`
+* index on `board_id`
 * `belongs_to user`
 * `belongs_to board`
+
+## `boards`
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `name`        | string    | not null                       |
+| `details`     | text      |                                |
+| `public`      | boolean   | not null                       |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `pin_id`      | integer   | indexed, foreign key           |
+| `created_at`  | datetime  | not null                       |
+| `update_at`   | datetime  | not null                       |
+* index on `user_id`
+* index on `pin_id`
+* `has_many pins`
+* `belongs_to user`
+
+## `follows`
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key        |
+| `follower_id` | string    | indexed, foreign key         |
+| `following_id`| string    | indexed, foreign key         |
+| `created_at`  | datetime  | not null                     |
+| `update_at`   | datetime  | not null                     |
+* index on `follower_id`
+* index on `following_id`
+* `belongs_to user`
+
 
