@@ -5,6 +5,6 @@ Welcome to the Pinspire wiki!
 * [Schema](https://github.com/qienzgao/Pinspire/wiki/Schema)
 * [Sample State]()
 * [Frontend routes and components]()
-* [Backend routes]()
+* [Backend routes](https://github.com/qienzgao/Pinspire/wiki/Backend-Routes)
 
 
