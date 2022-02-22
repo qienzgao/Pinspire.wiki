@@ -3,7 +3,7 @@ Welcome to the Pinspire wiki!
 [Pinspire Live]()
 * [MVP List](https://github.com/qienzgao/Pinspire/wiki/MVP-List)
 * [Schema](https://github.com/qienzgao/Pinspire/wiki/Schema)
-* [Sample State]()
+* [Sample State](https://github.com/qienzgao/Pinspire/wiki/Sample-State)
 * [Frontend routes and components]()
 * [Backend routes](https://github.com/qienzgao/Pinspire/wiki/Backend-Routes)
 
