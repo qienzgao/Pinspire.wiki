@@ -14,7 +14,7 @@
 | `website`         | string    |                           |
 | `created_at`      | datetime  | not null                  |
 | `update_at`       | datetime  | not null                  |
-* index on `email email, unique: true`
+* index on `email, unique: true`
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 * index on `name`
@@ -46,11 +46,9 @@
 | `details`     | text      |                                |
 | `public`      | boolean   | not null                       |
 | `user_id`     | integer   | not null, indexed, foreign key |
-| `pin_id`      | integer   | indexed, foreign key           |
 | `created_at`  | datetime  | not null                       |
 | `update_at`   | datetime  | not null                       |
 * index on `user_id`
-* index on `pin_id`
 * `has_many pins`
 * `belongs_to user`
 
