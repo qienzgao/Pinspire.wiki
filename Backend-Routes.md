@@ -4,7 +4,7 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users/:user_id` - returns the user's profile including user's info, pins and boards
+* `GET /api/users/:user_id` - returns the user's profile including user's info, following info, pins and boards
 * `POST /api/users` - sign up a new user
 * `PATCH /api/users/:user_id` - edit the user's profile info
 
