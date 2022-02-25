@@ -66,14 +66,14 @@
         1: {
            id: 1,
            userId: 1,
-           pinId: [1], 
+           public: true,
            name: "Avengers", 
            details: "How we save the world", 
         }
         2: {
           id: 2
           userId: 2,
-          pinId: [2], 
+          public: false,
           name: "Life Sharing", 
           details: "Love never ends.", 
         }
