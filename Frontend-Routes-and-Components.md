@@ -12,13 +12,13 @@
     - `LoginForm`
 
 ## Either:
-- `/api/users/:userId`
+- `/users/:userId`
     - `UserProfile`
     - `UserInfo`
     - `FollowInfo`
-- `api/pins/:pinId`
+- `/pins/:pinId`
     - `PinDetails`
-- `api/boards/:boardId`
+- `/boards/:boardId`
     - `BoardDetails`
 
         
