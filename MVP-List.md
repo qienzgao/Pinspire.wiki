@@ -25,4 +25,4 @@ Pinspire, a Pinterest clone, is an image sharing and social media service design
 ## 7. Bonus (2 days)
 * Bonus includes these features: Notification, Private Boards, Likes
 * Flexible timeframe for bonus after previous features have been implented
-### 7. Production README (0.5 days)
+## 7. Production README (0.5 days)
