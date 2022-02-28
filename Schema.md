@@ -56,8 +56,8 @@
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key        |
-| `follower_id` | string    | indexed, foreign key         |
-| `following_id`| string    | indexed, foreign key         |
+| `follower_id` | integer   | indexed, foreign key         |
+| `following_id`| integer   | indexed, foreign key         |
 | `created_at`  | datetime  | not null                     |
 | `update_at`   | datetime  | not null                     |
 * index on `follower_id`
