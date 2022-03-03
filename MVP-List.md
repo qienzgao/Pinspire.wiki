@@ -2,7 +2,7 @@
 Pinspire, a Pinterest clone, is an image sharing and social media service designed to enable saving and discovery of information (specifically "ideas") on the internet using images in the form of pinboards.
 
 ## 1. Hosting on Heroku (0.5 days)
-## 2. Splash Page and User Authentication (02/26/2022, 2 days)
+## 2. Splash Page and User Authentication (2 days)
 * Users are directed to splash page before logging in
 * Users can sign up, log in and log out in splash page
 * Users can use a demo login to try out Pinspire
